@@ -1,6 +1,7 @@
 # ========================
-# Node.js (FE & BE)
+# Node.js Dependencies (FE & BE)
 # ========================
+node_modules/
 **/node_modules/
 **/npm-debug.log*
 **/yarn-debug.log*
@@ -8,36 +9,125 @@
 **/pnpm-debug.log*
 
 # ========================
-# Build output
+# Build Output, Cache & Coverage
 # ========================
+dist/
+build/
+.next/
+out/
+.turbo/
+.cache/
+coverage/
 **/dist/
 **/build/
 **/.next/
 **/out/
+**/.turbo/
+**/.cache/
+**/coverage/
 *.tsbuildinfo
+**/*.tsbuildinfo
+.dart_tool/
+**/.dart_tool/
+.gradle/
+**/.gradle/
+.flutter-plugins-dependencies
 
 # ========================
-# Logs
+# Environment Variables & Secrets
 # ========================
+.env
+.env.*
+.env*.local
+**/.env
+**/.env.*
+**/.env*.local
+!.env.example
+!**/.env.example
+
+# ========================
+# Database Dumps & Backups
+# (Izinkan skema bersih & skrip migrasi resmi)
+# ========================
+*.sql
+**/*.sql
+*.dump
+**/*.dump
+*.bak
+**/*.bak
+*.sqlite
+**/*.sqlite
+*.sqlite3
+**/*.sqlite3
+*.db
+**/*.db
+!migration_*.sql
+!schema_klinik_kecantikan.sql
+
+# ========================
+# User Uploads & WhatsApp Auth Session
+# (Pertahankan struktur folder dengan .gitkeep)
+# ========================
+express_standart_be/public/uploads/*
+!express_standart_be/public/uploads/.gitkeep
+flutter_express_be/public/uploads/*
+!flutter_express_be/public/uploads/.gitkeep
+baileys_auth_info/
+**/baileys_auth_info/
+
+# ========================
+# Keys, Certificates & 3rd-Party Credentials
+# ========================
+*.pem
+**/*.pem
+*.key
+**/*.key
+*.p12
+**/*.p12
+*.pfx
+**/*.pfx
+*.crt
+**/*.crt
+*.cer
+**/*.cer
+*.jks
+**/*.jks
+*.keystore
+**/*.keystore
+key.properties
+**/key.properties
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+service-account*.json
+**/service-account*.json
+**/core/key/
+**/lib/key/
+
+# ========================
+# Temp, Scratch, Test Scripts & Logs
+# ========================
+**/temp/
+**/tmp/
+**/scripts/scratch/
+express_standart_be/scripts/seeds/
+express_standart_be/scripts/test_*.js
+flutter_express_be/scripts/
 **/logs/
 **/*.log
+*.log
+*.tmp
+*.swp
+nul
 
 # ========================
-# OS / Editor
+# OS & Editor Files
 # ========================
 .DS_Store
 Thumbs.db
+desktop.ini
 .vscode/
 .idea/
 
 run_dev.sh
-
-# ========================
-# Local Environment & Secrets
-# ========================
-.env.local
-**/.env.local
-*.local
-baileys_auth_info/
-**/baileys_auth_info/
-
